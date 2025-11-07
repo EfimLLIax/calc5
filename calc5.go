@@ -6,5 +6,5 @@ func AddInts(x ...int) int {
 	for _, v := range x {
 		sum += v
 	}
-	return sum
+	return sum * 2
 }
